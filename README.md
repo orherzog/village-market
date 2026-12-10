@@ -1,12 +1,6 @@
-# Village Market: landing page (4 design directions)
+# Village Market: landing page
 
-- `/` version picker
-- `/1-minimal/` Minimal, upscale (Zodiak + Switzer)
-- `/2-boho/` Tropical boho (Gambetta + General Sans)
-- `/3-modern/` Clean modern (Satoshi)
-- `/4-bold/` Bold & colorful (Clash Display + Satoshi)
-
-Pick one, then make it the homepage: `cp 2-boho/index.html index.html` and delete the other folders.
+Bold & colorful direction (Clash Display + Satoshi). Single `index.html`, no build step.
 
 ## Config (bottom of each index.html)
 - `WHATSAPP_URL`: WhatsApp Business short link (Business app > Tools > Short link)
