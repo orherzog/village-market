@@ -128,7 +128,8 @@ footer{margin-top:clamp(60px,8vw,100px);padding-block:22px;border-top:2px solid 
 .fab{position:fixed;right:16px;bottom:16px;z-index:40;width:60px;height:60px;border-radius:50%;background:#25D366;display:none;place-items:center;border:2.5px solid var(--ink);box-shadow:3px 3px 0 var(--ink)}
 .fab svg{width:28px;height:28px;color:#fff}
 @media(max-width:760px){.fab.on{display:grid}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(prefers-reduced-motion:reduce){*:not(.track){animation:none!important;transition:none!important}html{scroll-behavior:auto}.marquee .track{animation-duration:60s}}
+.marquee.paused .track{animation-play-state:paused}
 </style>
 </head>
 <body>
@@ -153,7 +154,7 @@ footer{margin-top:clamp(60px,8vw,100px);padding-block:22px;border-top:2px solid 
   </div>
 </div></header>
 
-<div class="marquee" aria-hidden="true"><div class="track">
+<div class="marquee" aria-hidden="true" onclick="this.classList.toggle('paused')"><div class="track">
   <span>Street food</span><span>Cocktails</span><span>Coffee</span><span>Live music</span><span>Family nights</span><span>Chaloklum</span>
   <span>Street food</span><span>Cocktails</span><span>Coffee</span><span>Live music</span><span>Family nights</span><span>Chaloklum</span>
 </div></div>
