@@ -4,6 +4,50 @@
 (function () {
   var T = {
     th: {
+      nav_faq: "คำถามที่พบบ่อย",
+      f_food: "คุณทำอาหารอะไร?",
+      f_food_ph: "เช่น ปิ้งย่างอีสาน พิซซ่าเตาฟืน โบวล์วีแกน",
+      f_size: "ขนาดแผง",
+      f_size0: "ยังไม่แน่ใจ",
+      f_size1: "เล็ก (ประมาณ 2.5×3 ม.)",
+      f_size2: "กลาง",
+      f_size3: "ใหญ่ (สูงสุด 4×3.5 ม.)",
+      f_exp: "ประสบการณ์",
+      f_exp0: "เลือก",
+      f_exp1: "ขายในตลาดอยู่แล้ว",
+      f_exp2: "มีร้านอาหารหรือคาเฟ่",
+      f_exp3: "เริ่มต้นใหม่",
+      f_link: "Instagram หรือลิงก์เมนู",
+      f_opt: "(ไม่บังคับ)",
+      f_more: "มีอะไรอยากบอกเพิ่มไหม?",
+      f_send: "ส่งทาง WhatsApp",
+      f_alt: "อยากคุยกันเลย?",
+      f_alt_a: "ทักเราทาง WhatsApp",
+      f_err: "กรุณาบอกเราว่าคุณทำอาหารอะไร",
+      m_hi: "สวัสดี! สนใจเช่าแผงที่ Village Market",
+      m_food: "อาหาร",
+      m_size: "ขนาดแผง",
+      m_exp: "ประสบการณ์",
+      m_link: "Instagram/เมนู",
+      m_more: "เพิ่มเติม",
+      faq_h: "ข้อควรรู้",
+      faq_q1: "Village Market อยู่ที่ไหน?",
+      faq_a1: "อยู่ที่โฉลกหลำ ทางตอนเหนือของเกาะพะงัน ริมถนนไปหาดมาลิบู <a href=\"https://www.google.com/maps/search/?api=1&amp;query=9.786935,99.999540\" target=\"_blank\" rel=\"noopener\">เปิดใน Google Maps</a>",
+      faq_q2: "จะเปิดเมื่อไหร่?",
+      faq_a2: "เรากำลังเตรียมตัว กด “แจ้งเตือนทาง WhatsApp” แล้วเราจะส่งข้อความหาคุณเมื่อตลาดเปิด",
+      faq_q3: "มีที่จอดรถไหม?",
+      faq_a3: "มี ที่จอดรถฟรีในพื้นที่ เดินทางสะดวกทั้งมอเตอร์ไซค์และรถยนต์",
+      faq_q4: "เหมาะกับเด็กไหม?",
+      faq_a4: "เหมาะมาก Village Market ออกแบบมาเพื่อครอบครัว มีมุมเด็กและพื้นที่กว้างขวาง",
+      faq_q5: "พาสุนัขมาได้ไหม?",
+      faq_a5: "ได้ ยินดีต้อนรับสุนัข",
+      faq_q6: "มีอาหารวีแกนและมังสวิรัติไหม?",
+      faq_a6: "มี คุณจะพบเมนูวีแกนและมังสวิรัติในแผงต่าง ๆ",
+      faq_q7: "จ่ายด้วยบัตรได้ไหม?",
+      faq_a7: "ได้ รับชำระด้วยบัตร",
+      faq_q8: "จะเช่าแผงได้อย่างไร?",
+      faq_a8: "กรอกแบบฟอร์มสั้น ๆ ในส่วน “สแกนป้ายของเรา?” หรือทักเราทาง WhatsApp แล้วเล่าเรื่องอาหารของคุณให้เราฟัง",
+      ig_h: "บน Instagram",
       nav_about: 'เกี่ยวกับเรา', nav_inside: 'ภายในตลาด', nav_food: 'อาหาร', nav_bar: 'บาร์และคาเฟ่', nav_events: 'อีเวนต์', nav_vendors: 'สำหรับผู้ค้า', nav_contact: 'ติดต่อ',
       tag: 'หัวใจใหม่ของอาหารในโฉลกหลำ',
       loc: 'โฉลกหลำ เกาะพะงัน ริมถนนไปหาดมาลิบู',
@@ -49,6 +93,50 @@
       wa_notify: 'สวัสดี! ช่วยแจ้งฉันเมื่อ Village Market เปิดด้วยนะ 🙌'
     },
     he: {
+      nav_faq: "שאלות נפוצות",
+      f_food: "מה אתם מבשלים?",
+      f_food_ph: "למשל: גריל איסאני, פיצה מתנור עצים, קערות טבעוניות",
+      f_size: "גודל דוכן",
+      f_size0: "עוד לא בטוח/ה",
+      f_size1: "קטן (בערך ⁦2.5×3 מ׳⁩)",
+      f_size2: "בינוני",
+      f_size3: "גדול (עד ⁦4×3.5 מ׳⁩)",
+      f_exp: "ניסיון",
+      f_exp0: "בחירה",
+      f_exp1: "מוכר/ת בשווקים",
+      f_exp2: "יש לי מסעדה או בית קפה",
+      f_exp3: "מתחיל/ה משהו חדש",
+      f_link: "אינסטגרם או קישור לתפריט",
+      f_opt: "(לא חובה)",
+      f_more: "עוד משהו?",
+      f_send: "שליחה בוואטסאפ",
+      f_alt: "מעדיפים פשוט לדבר?",
+      f_alt_a: "כתבו לנו בוואטסאפ",
+      f_err: "ספרו לנו מה אתם מבשלים",
+      m_hi: "היי! אני מעוניין/ת בדוכן ב-Village Market",
+      m_food: "אוכל",
+      m_size: "גודל דוכן",
+      m_exp: "ניסיון",
+      m_link: "אינסטגרם/תפריט",
+      m_more: "עוד",
+      faq_h: "טוב לדעת",
+      faq_q1: "איפה נמצא Village Market?",
+      faq_a1: "בצ׳לוקלום, בצפון קו פנגן, על הדרך לחוף מליבו. <a href=\"https://www.google.com/maps/search/?api=1&amp;query=9.786935,99.999540\" target=\"_blank\" rel=\"noopener\">פתיחה ב-Google Maps</a>",
+      faq_q2: "מתי פותחים?",
+      faq_a2: "אנחנו בהכנות. לחצו על “עדכנו אותי בוואטסאפ” ונשלח לכם הודעה כשהשוק נפתח.",
+      faq_q3: "יש חניה?",
+      faq_a3: "כן, חניה חינם במקום, נוח להגיע בקטנוע או ברכב.",
+      faq_q4: "מתאים לילדים?",
+      faq_a4: "כן. Village Market נבנה בשביל משפחות, עם פינת ילדים והרבה מקום לזוז.",
+      faq_q5: "אפשר להגיע עם כלב?",
+      faq_a5: "כן, כלבים מוזמנים.",
+      faq_q6: "יש אוכל טבעוני וצמחוני?",
+      faq_a6: "כן, יש מנות טבעוניות וצמחוניות בין הדוכנים.",
+      faq_q7: "אפשר לשלם בכרטיס?",
+      faq_a7: "כן, אפשר לשלם בכרטיס.",
+      faq_q8: "איך מקבלים דוכן?",
+      faq_a8: "ממלאים את הטופס הקצר באזור “סרקתם את השלט?”, או כותבים לנו בוואטסאפ ומספרים על האוכל שלכם.",
+      ig_h: "באינסטגרם",
       nav_about: 'אודות', nav_inside: 'בפנים', nav_food: 'אוכל', nav_bar: 'בר וקפה', nav_events: 'אירועים', nav_vendors: 'לספקים', nav_contact: 'צור קשר',
       tag: 'הלב החדש של סצנת האוכל בצ\'לוקלום',
       loc: 'צ\'לוקלום, קו פנגן, על הדרך לחוף מליבו',
@@ -97,13 +185,17 @@
   var EN_WA = {
     wa: 'Hi Village Market! ',
     wa_vendor: "Hi! I'm a food vendor and I'm interested in a stall at Village Market. My food: ",
-    wa_notify: 'Hi! Please let me know when Village Market opens 🙌'
+    wa_notify: 'Hi! Please let me know when Village Market opens 🙌',
+    m_hi: "Hi! I'm interested in a stall at Village Market", m_food: 'Food', m_size: 'Stall size', m_exp: 'Experience', m_link: 'Instagram/menu', m_more: 'More',
+    f_err: 'Please tell us what you cook.'
   };
+  var CUR = 'en';
 
   // Snapshot English from the HTML so switching back works.
   var EN = {};
   document.querySelectorAll('[data-i18n]').forEach(function (el) { EN[el.dataset.i18n] = el.textContent; });
   document.querySelectorAll('[data-i18n-html]').forEach(function (el) { EN[el.dataset.i18nHtml] = el.innerHTML; });
+  document.querySelectorAll('[data-i18n-ph]').forEach(function (el) { EN[el.dataset.i18nPh] = el.placeholder; });
 
   var NUMBER = (window.VM_WHATSAPP_NUMBER || '');
   function waLink(text) { return 'https://wa.me/' + NUMBER + '?text=' + encodeURIComponent(text); }
@@ -118,6 +210,10 @@
     document.querySelectorAll('[data-i18n-html]').forEach(function (el) {
       var k = el.dataset.i18nHtml; el.innerHTML = d[k] || EN[k];
     });
+    document.querySelectorAll('[data-i18n-ph]').forEach(function (el) {
+      var k = el.dataset.i18nPh; el.placeholder = d[k] || EN[k];
+    });
+    CUR = lang;
     var w = lang === 'en' ? EN_WA : d;
     document.querySelectorAll('.js-wa').forEach(function (a) { a.href = waLink(w.wa); });
     document.querySelectorAll('.js-wa-vendor').forEach(function (a) { a.href = waLink(w.wa_vendor); });
@@ -145,4 +241,22 @@
     b.addEventListener('click', function () { apply(b.dataset.lang); });
   });
   apply(initial());
+
+  // Vendor form: compose a WhatsApp message in the visitor's language
+  var form = document.getElementById('vform');
+  if (form) form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = CUR === 'en' ? EN_WA : T[CUR];
+    var g = function (n) { return (form.elements[n].value || '').trim(); };
+    var opt = function (n) { var el = form.elements[n]; return el.value ? el.options[el.selectedIndex].textContent.trim() : ''; };
+    var err = document.getElementById('vform-err');
+    if (!g('food')) { err.textContent = d.f_err; form.elements.food.focus(); return; }
+    err.textContent = '';
+    var lines = [d.m_hi, '', d.m_food + ': ' + g('food')];
+    if (opt('size')) lines.push(d.m_size + ': ' + opt('size'));
+    if (opt('exp')) lines.push(d.m_exp + ': ' + opt('exp'));
+    if (g('link')) lines.push(d.m_link + ': ' + g('link'));
+    if (g('more')) lines.push(d.m_more + ': ' + g('more'));
+    window.open(waLink(lines.join('\n')), '_blank', 'noopener');
+  });
 })();
