@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /sign/
+
+Sitemap: https://villagemarket-kpg.com/sitemap.xml
