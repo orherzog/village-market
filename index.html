@@ -21,7 +21,7 @@
 <meta property="og:locale:alternate" content="he_IL">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://villagemarket-kpg.com/og.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FoodEstablishment", "name": "Village Market", "alternateName": "Village Market Chaloklum", "url": "https://villagemarket-kpg.com/", "image": "https://villagemarket-kpg.com/og.jpg", "description": "Village Market is a food market and bar in Chaloklum, Koh Phangan: hand-picked Thai and international food stalls around a 360° bar, a wooden cafe, kids corner and live music.", "servesCuisine": ["Thai", "International"], "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Bar", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Cafe", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kids play area", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Live music", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Parking", "value": true}], "address": {"@type": "PostalAddress", "addressLocality": "Chaloklum, Koh Phangan", "addressRegion": "Surat Thani", "addressCountry": "TH"}, "areaServed": "Koh Phangan", "knowsLanguage": ["en", "th", "he"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FoodEstablishment", "name": "Village Market", "alternateName": "Village Market Chaloklum", "url": "https://villagemarket-kpg.com/", "image": "https://villagemarket-kpg.com/og.jpg", "description": "Village Market is a food market and bar in Chaloklum, Koh Phangan: hand-picked Thai and international food stalls around a 360° bar, a wooden cafe, kids corner and live music.", "servesCuisine": ["Thai", "International"], "amenityFeature": [{"@type": "LocationFeatureSpecification", "name": "Bar", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Cafe", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Kids play area", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Live music", "value": true}, {"@type": "LocationFeatureSpecification", "name": "Parking", "value": true}], "address": {"@type": "PostalAddress", "addressLocality": "Chaloklum, Koh Phangan", "addressRegion": "Surat Thani", "addressCountry": "TH"}, "areaServed": "Koh Phangan", "knowsLanguage": ["en", "th", "he"], "geo": {"@type": "GeoCoordinates", "latitude": 9.786935, "longitude": 99.99954}, "hasMap": "https://www.google.com/maps/search/?api=1&query=9.786935,99.999540"}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='32' fill='%23FFD23F'/><path d='M12 40h40' stroke='%23E8291C' stroke-width='8'/></svg>">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -168,6 +168,9 @@ footer{margin-top:clamp(60px,8vw,100px);padding-block:22px;border-top:2px solid 
 @media(prefers-reduced-motion:reduce){*:not(.track){animation:none!important;transition:none!important}html{scroll-behavior:auto}.marquee .track{animation-duration:60s}}
 .marquee.paused .track{animation-play-state:paused}
 
+.mapbox{margin-top:40px;border:3px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:6px 6px 0 var(--ink);aspect-ratio:16/7;background:var(--cream)}
+.mapbox iframe{display:block;width:100%;height:100%;border:0}
+@media(max-width:700px){.mapbox{aspect-ratio:4/3}}
 /* language switcher */
 .bar{gap:20px}
 .lang{display:flex;gap:4px;border:2px solid var(--cream);border-radius:999px;padding:3px;flex:none}
@@ -304,9 +307,10 @@ html[dir="rtl"] .fab{right:auto;left:16px}
 <section class="contact" id="contact"><div class="wrap">
   <h2 class="d" data-i18n="c_h">Say hello</h2>
   <div class="row">
-    <p data-i18n-html="c_p">Chaloklum, Koh Phangan, Thailand<br>On the road to Malibu Beach<br><a class="map" href="https://maps.google.com/?q=Malibu+Beach+Chaloklum+Koh+Phangan" target="_blank" rel="noopener">Open in Google Maps</a></p>
+    <p data-i18n-html="c_p">Chaloklum, Koh Phangan, Thailand<br>On the road to Malibu Beach<br><a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=9.786935,99.999540" target="_blank" rel="noopener">Open in Google Maps</a></p>
     <a class="btn js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta">Contact us on WhatsApp</span></a>
   </div>
+  <div class="mapbox"><iframe src="https://maps.google.com/maps?q=9.786935,99.999540&amp;z=16&amp;hl=en&amp;output=embed" title="Village Market location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   <footer><span>© <span class="js-yr"></span> Village Market</span><span>Photos: Kelvin Zyteng, John Aledia, Frames For Your Heart, Vernon Raineil Cenzon, Diego Arenas de Rodrigo, Markus Winkler, Cory Bjork, Quang Tran on Unsplash</span></footer>
 </div></section>
 
