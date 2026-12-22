@@ -39,17 +39,11 @@ a{color:inherit}
 h1,h2,h3{text-wrap:balance}
 h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 
-.btn{display:inline-flex;align-items:center;gap:10px;height:58px;padding:0 26px;border-radius:999px;background:var(--yellow);color:var(--ink);text-decoration:none;font-weight:700;border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn{display:inline-flex;align-items:center;gap:10px;height:58px;padding:0 26px;border-radius:999px;background:var(--orange);color:var(--ink);text-decoration:none;font-weight:700;border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
 .btn svg{width:22px;height:22px}
-.btn.map{background:var(--cream);color:var(--ink)}
-.btn.map,.btn:has(.ico-tile),.btn:has(> img){padding-left:12px;gap:12px}
-.btn > img,.btn .ico-tile{width:34px;height:34px;flex:none;border-radius:9px;display:block}
-.btn .ico-tile{display:grid;place-items:center;background:var(--sand);border:2px solid var(--ink);color:var(--ink)}
-.btn .ico-tile svg{width:18px;height:18px}
-.btn.ghost .ico-tile{background:rgba(247,235,208,.2);border-color:var(--cream);color:var(--cream)}
-.btn.ghost:hover .ico-tile{background:var(--sand);border-color:var(--ink);color:var(--ink)}
+.btn.dir{background:var(--teal);color:var(--cream)}
 
 /* hero */
 .hero{background:var(--red);color:var(--cream);position:relative;overflow:hidden}
@@ -179,7 +173,7 @@ footer{margin-top:clamp(60px,8vw,100px);padding-block:22px;border-top:2px solid 
 .mapbox iframe{display:block;width:100%;height:100%;border:0}
 @media(max-width:700px){.mapbox{aspect-ratio:4/3}}
 .cbtns{display:flex;flex-wrap:wrap;gap:14px}
-.btn.ig{background:var(--cream)}
+.btn.ig,.btn.cream{background:var(--cream);color:var(--ink)}
 .contact footer a{color:inherit}
 /* language switcher */
 .bar{gap:20px}
@@ -597,7 +591,7 @@ fill="currentColor" stroke="none">
 22 34 28 55 31 119 l3 78 -48 51 c-27 29 -69 64 -94 78 l-45 27 -335 -1 c-184
 -1 -535 -3 -780 -5 -481 -4 -575 4 -725 63 -27 11 -145 39 -260 63 -116 24
 -239 55 -275 69 -139 57 -440 86 -675 66z"/>
-</g></symbol><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43Zm8.03-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.6l6.01-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.25 0 11.34-5.08 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02Z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></symbol></svg>
+</g></symbol><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43Zm8.03-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.6l6.01-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.25 0 11.34-5.08 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02Z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></symbol><symbol id="i-map" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 9.5h7.5L15 15h5"/><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M8 5.5v12M17 12.5v6"/><path stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 4.4a3.2 3.2 0 0 0-3.2 3.1c0 2.3 3.2 6 3.2 6s3.2-3.7 3.2-6A3.2 3.2 0 0 0 12 4.4z"/><circle cx="12" cy="7.5" r="1.2" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol><symbol id="i-stall" viewBox="0 0 24 24" fill="none"><path stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.5 9.5h17L18 5H6L3.5 9.5z"/><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M7 5.2V14M12 5v9M17 5.2V14"/><path stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 14h14v5H5z"/><path stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M8.5 16.2h3.2M14.2 16.5h3"/></symbol></svg>
 
 <header class="hero" id="top"><div class="wrap">
   <div class="bar"><a class="brand" href="#top"><img src="/assets/sun.svg" alt="" width="44" height="30"><b>Village Market</b></a>
@@ -610,9 +604,9 @@ fill="currentColor" stroke="none">
       <p class="tag" data-i18n="tag">The new heart of Chaloklum's food scene</p>
       <p class="loc" data-i18n="loc">Chaloklum, Koh Phangan, by the road to Malibu Beach</p>
       <div class="ctas">
-        <a class="btn js-wa" href="#" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span data-i18n="cta">Contact us on WhatsApp</span></a>
-        <a class="btn map" href="https://www.google.com/maps/dir/?api=1&amp;destination=Village+Market+Chaloklum" target="_blank" rel="noopener"><img src="/assets/map-pin.svg" alt="" width="34" height="34" aria-hidden="true"><span data-i18n="dir">Get directions</span></a>
-        <a class="btn ghost" href="#vendors"><img src="/assets/stall.svg" alt="" width="34" height="34" aria-hidden="true"><span data-i18n="cta_vendor_link">Food vendor? Get a stall</span></a>
+        <a class="btn js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta">Contact us on WhatsApp</span></a>
+        <a class="btn dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=Village+Market+Chaloklum" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="dir">Get directions</span></a>
+        <a class="btn cream" href="#vendors"><svg aria-hidden="true"><use href="#i-stall"/></svg><span data-i18n="cta_vendor_link">Food vendor? Get a stall</span></a>
       </div>
     </div>
     <div class="stack" aria-hidden="true">
@@ -678,7 +672,7 @@ fill="currentColor" stroke="none">
     <li><span data-i18n="ev4">Open mic</span> <span class="dsc" data-i18n="ev4d">Bring your song, your poem or your joke.</span></li>
     <li><span data-i18n="ev5">Seasonal celebrations</span> <span class="dsc" data-i18n="ev5d">Thai holidays and island festivals, market style.</span></li>
   </ul>
-  <div class="notify"><p data-i18n="notify_q">Want to know when we open?</p><a class="btn js-wa-notify" href="#" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span data-i18n="notify_btn">Notify me on WhatsApp</span></a><a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-ig"/></svg></span>@villagemarket.kpg</a></div>
+  <div class="notify"><p data-i18n="notify_q">Want to know when we open?</p><a class="btn js-wa-notify" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="notify_btn">Notify me on WhatsApp</span></a><a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@villagemarket.kpg</a></div>
 </div></section>
 
 <section class="film" id="film"><div class="wrap">
@@ -703,7 +697,7 @@ fill="currentColor" stroke="none">
       <label><span><span data-i18n="f_link">Instagram or menu link</span> <span class="opt" data-i18n="f_opt">(optional)</span></span><input name="link" inputmode="url" autocomplete="off" placeholder="@yourfood"></label>
       <label><span><span data-i18n="f_more">Anything else?</span> <span class="opt" data-i18n="f_opt">(optional)</span></span><textarea name="more"></textarea></label>
       <p class="err" id="vform-err" role="alert" aria-live="polite"></p>
-      <button class="btn" type="submit"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span data-i18n="f_send">Send on WhatsApp</span></button>
+      <button class="btn" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="f_send">Send on WhatsApp</span></button>
     </form>
     <p class="alt"><span data-i18n="f_alt">Prefer to just chat?</span> <a class="js-wa-vendor" href="#" target="_blank" rel="noopener" data-i18n="f_alt_a">Message us on WhatsApp</a></p>
   </div>
@@ -716,15 +710,15 @@ fill="currentColor" stroke="none">
   <div class="list"><details><summary data-i18n="faq_q1">Where is Village Market?</summary><p data-i18n-html="faq_a1">In Chaloklum, in the north of Koh Phangan, on the road to Malibu Beach. <a href="https://www.google.com/maps?cid=17226743170002979274" target="_blank" rel="noopener">Open in Google Maps</a></p></details><details><summary data-i18n="faq_q2">When do you open?</summary><p data-i18n-html="faq_a2">We are getting ready. Tap “Notify me on WhatsApp” and we will message you when the market opens.</p></details><details><summary data-i18n="faq_q3">Is there parking?</summary><p data-i18n-html="faq_a3">Yes, free parking on site, easy to reach by scooter or car.</p></details><details><summary data-i18n="faq_q4">Is it good for kids?</summary><p data-i18n-html="faq_a4">Yes. Village Market is designed for families, with a kids corner and plenty of space to move around.</p></details><details><summary data-i18n="faq_q5">Can I bring my dog?</summary><p data-i18n-html="faq_a5">Yes, dogs are welcome.</p></details><details><summary data-i18n="faq_q6">Are there vegan and vegetarian options?</summary><p data-i18n-html="faq_a6">Yes, you will find vegan and vegetarian dishes among the stalls.</p></details><details><summary data-i18n="faq_q7">Can I pay by card?</summary><p data-i18n-html="faq_a7">Yes, card payments are accepted.</p></details><details><summary data-i18n="faq_q8">How do I get a stall?</summary><p data-i18n-html="faq_a8">Fill in the short form in the “Scanned our sign?” section, or message us on WhatsApp and tell us about your food.</p></details></div>
 </div></section>
 <section class="insta" id="instagram"><div class="wrap">
-  <div class="head"><h2 class="d" data-i18n="ig_h">On Instagram</h2><a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-ig"/></svg></span>@villagemarket.kpg</a></div>
+  <div class="head"><h2 class="d" data-i18n="ig_h">On Instagram</h2><a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@villagemarket.kpg</a></div>
   <div class="feed" id="igfeed"></div>
 </div></section>
 <section class="contact" id="contact"><div class="wrap">
   <h2 class="d" data-i18n="c_h">Say hello</h2>
   <div class="row">
     <p data-i18n-html="c_p">Chaloklum, Koh Phangan, Thailand<br>On the road to Malibu Beach<br><a class="map" href="https://www.google.com/maps?cid=17226743170002979274" target="_blank" rel="noopener">Open in Google Maps</a></p>
-    <div class="cbtns"><a class="btn js-wa" href="#" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span data-i18n="cta">Contact us on WhatsApp</span></a>
-    <a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-ig"/></svg></span><span data-i18n="ig">Follow us on Instagram</span></a></div>
+    <div class="cbtns"><a class="btn js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta">Contact us on WhatsApp</span></a>
+    <a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span data-i18n="ig">Follow us on Instagram</span></a></div>
   </div>
   <div class="mapbox"><iframe src="https://maps.google.com/maps?cid=17226743170002979274&amp;z=16&amp;hl=en&amp;output=embed" title="Village Market location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   <img class="foot-logo" src="/assets/logo.svg" alt="" width="150" height="161" loading="lazy">
