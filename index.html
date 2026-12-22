@@ -68,7 +68,14 @@ h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 .sticker.a{top:-2%;right:4%;transform:rotate(8deg)}
 .sticker.b{bottom:22%;right:-2%;transform:rotate(-6deg);background:var(--orange)}
 .sticker.c{top:40%;left:-6%;transform:rotate(-10deg);background:var(--cream)}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.stack{max-width:520px;margin:12px auto 0;width:92%}}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-grid > :first-child{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .hero h1.logo img{margin-inline:auto}
+  .hero .tag{margin-inline:auto}
+  .hero .ctas{flex-direction:column;align-items:center;justify-content:center;width:100%}
+  .stack{max-width:520px;margin:12px auto 0;width:92%}
+}
 
 /* marquee */
 .marquee{background:var(--yellow);border-block:3px solid var(--ink);overflow:hidden;white-space:nowrap;contain:paint;max-width:100vw}
