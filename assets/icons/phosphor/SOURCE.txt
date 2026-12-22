@@ -1,0 +1,1 @@
+Phosphor Icons (fill) — MIT. Source: @phosphor-icons/core@2.1.1
