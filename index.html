@@ -43,6 +43,8 @@ h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
 .btn svg{width:22px;height:22px}
+.btn.map{background:var(--cream);color:var(--ink);padding-left:12px;gap:12px}
+.btn.map img{width:34px;height:34px;flex:none;border-radius:9px;display:block}
 
 /* hero */
 .hero{background:var(--red);color:var(--cream);position:relative;overflow:hidden}
@@ -604,7 +606,7 @@ fill="currentColor" stroke="none">
       <p class="loc" data-i18n="loc">Chaloklum, Koh Phangan, by the road to Malibu Beach</p>
       <div class="ctas">
         <a class="btn js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta">Contact us on WhatsApp</span></a>
-        <a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Village+Market+Chaloklum" target="_blank" rel="noopener" data-i18n="dir">Get directions</a>
+        <a class="btn map" href="https://www.google.com/maps/dir/?api=1&amp;destination=Village+Market+Chaloklum" target="_blank" rel="noopener"><img src="/assets/map-pin.svg" alt="" width="34" height="34" aria-hidden="true"><span data-i18n="dir">Get directions</span></a>
         <a class="btn ghost" href="#vendors" data-i18n="cta_vendor_link">Food vendor? Get a stall</a>
       </div>
     </div>
