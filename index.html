@@ -39,10 +39,12 @@ a{color:inherit}
 h1,h2,h3{text-wrap:balance}
 h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 
-.btn{display:inline-flex;align-items:center;gap:10px;height:58px;padding:0 26px;border-radius:999px;background:var(--yellow);color:var(--ink);text-decoration:none;font-weight:700;border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn{display:inline-flex;align-items:center;gap:10px;height:58px;padding:0 26px;border-radius:999px;background:var(--orange);color:var(--ink);text-decoration:none;font-weight:700;border:2.5px solid var(--ink);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
-.btn svg{width:22px;height:22px}
+.btn svg{width:24px;height:24px;flex:none}
+.btn.dir{background:var(--yellow);color:var(--ink);padding-left:14px;gap:12px}
+.btn.dir svg{width:24px;height:24px}
 
 /* hero */
 .hero{background:var(--red);color:var(--cream);position:relative;overflow:hidden}
@@ -66,7 +68,14 @@ h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 .sticker.a{top:-2%;right:4%;transform:rotate(8deg)}
 .sticker.b{bottom:22%;right:-2%;transform:rotate(-6deg);background:var(--orange)}
 .sticker.c{top:40%;left:-6%;transform:rotate(-10deg);background:var(--cream)}
-@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.stack{max-width:520px;margin:12px auto 0;width:92%}}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-grid > :first-child{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .hero h1.logo img{margin-inline:auto}
+  .hero .tag{margin-inline:auto}
+  .hero .ctas{flex-direction:column;align-items:center;justify-content:center;width:100%}
+  .stack{max-width:520px;margin:12px auto 0;width:92%}
+}
 
 /* marquee */
 .marquee{background:var(--yellow);border-block:3px solid var(--ink);overflow:hidden;white-space:nowrap;contain:paint;max-width:100vw}
@@ -84,9 +93,7 @@ h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 .about p+p{margin-top:16px}
 
 /* hero location */
-.hero .loc{margin-top:10px;font-weight:500;opacity:.85;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
-.hero .loc a{color:var(--yellow);font-weight:700;text-decoration:underline;text-underline-offset:3px;opacity:1}
-.hero .loc a:hover{color:var(--cream)}
+.hero .loc{margin-top:10px;font-weight:500;opacity:.85}
 
 /* inside */
 .inside{background:var(--yellow);padding-block:clamp(80px,11vw,140px);border-block:3px solid var(--ink)}
@@ -174,7 +181,7 @@ footer{margin-top:clamp(60px,8vw,100px);padding-block:22px;border-top:2px solid 
 .mapbox iframe{display:block;width:100%;height:100%;border:0}
 @media(max-width:700px){.mapbox{aspect-ratio:4/3}}
 .cbtns{display:flex;flex-wrap:wrap;gap:14px}
-.btn.ig{background:var(--cream)}
+.btn.ig,.btn.cream{background:var(--cream);color:var(--ink)}
 .contact footer a{color:inherit}
 /* language switcher */
 .bar{gap:20px}
@@ -592,7 +599,7 @@ fill="currentColor" stroke="none">
 22 34 28 55 31 119 l3 78 -48 51 c-27 29 -69 64 -94 78 l-45 27 -335 -1 c-184
 -1 -535 -3 -780 -5 -481 -4 -575 4 -725 63 -27 11 -145 39 -260 63 -116 24
 -239 55 -275 69 -139 57 -440 86 -675 66z"/>
-</g></symbol><symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35ZM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43 2.52 0 4.89.98 6.67 2.77a9.37 9.37 0 0 1 2.76 6.67c0 5.2-4.24 9.43-9.44 9.43Zm8.03-17.46A11.27 11.27 0 0 0 12.05.72C5.8.72.7 5.8.7 12.06c0 2 .52 3.95 1.52 5.67L.6 23.6l6.01-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.25 0 11.34-5.08 11.34-11.34 0-3.03-1.18-5.88-3.32-8.02Z"/></symbol><symbol id="i-ig" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Z"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></symbol></svg>
+</g></symbol><!-- Button icons: Phosphor Icons fill (MIT) @phosphor-icons/core --><symbol id="i-wa" viewBox="0 0 256 256"><path fill="currentColor" d="M152.58,145.23l23,11.48A24,24,0,0,1,152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155ZM232,128A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-40,24a8,8,0,0,0-4.42-7.16l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88A40,40,0,0,0,192,152Z"/></symbol><symbol id="i-ig" viewBox="0 0 256 256"><path fill="currentColor" d="M176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24ZM128,176a48,48,0,1,1,48-48A48.05,48.05,0,0,1,128,176Zm60-96a12,12,0,1,1,12-12A12,12,0,0,1,188,80Zm-28,48a32,32,0,1,1-32-32A32,32,0,0,1,160,128Z"/></symbol><symbol id="i-map" viewBox="0 0 256 256"><path fill="currentColor" d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM96,176a8,8,0,0,0-1.94.24L40,189.75V62.25L95.07,48.48l.93.46Zm120,17.75-55.07,13.77-.93-.46V80a8,8,0,0,0,1.94-.23L216,66.25Z"/></symbol><symbol id="i-stall" viewBox="0 0 256 256"><path fill="currentColor" d="M231.69,93.81,217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.81A7.94,7.94,0,0,0,24,96v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96A7.94,7.94,0,0,0,231.69,93.81ZM88,112a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8H88Zm64,0a24,24,0,0,1-48,0v-8h48Zm64,0a24,24,0,0,1-11.07,20.2,8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48Z"/></symbol></svg>
 
 <header class="hero" id="top"><div class="wrap">
   <div class="bar"><a class="brand" href="#top"><img src="/assets/sun.svg" alt="" width="44" height="30"><b>Village Market</b></a>
@@ -603,10 +610,11 @@ fill="currentColor" stroke="none">
     <div>
       <h1 class="logo"><img src="/assets/logo.svg" alt="Village Market" width="430" height="462" fetchpriority="high"></h1>
       <p class="tag" data-i18n="tag">The new heart of Chaloklum's food scene</p>
-      <p class="loc"><span data-i18n="loc">Chaloklum, Koh Phangan, by the road to Malibu Beach</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Village+Market+Chaloklum" target="_blank" rel="noopener" data-i18n="dir">Get directions</a></p>
+      <p class="loc" data-i18n="loc">Chaloklum, Koh Phangan, by the road to Malibu Beach</p>
       <div class="ctas">
         <a class="btn js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta">Contact us on WhatsApp</span></a>
-        <a class="btn ghost" href="#vendors" data-i18n="cta_vendor_link">Food vendor? Get a stall</a>
+        <a class="btn dir" href="https://www.google.com/maps/dir/?api=1&amp;destination=Village+Market+Chaloklum" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-map"/></svg><span data-i18n="dir">Get directions</span></a>
+        <a class="btn cream" href="#vendors"><svg aria-hidden="true"><use href="#i-stall"/></svg><span data-i18n="cta_vendor_link">Food vendor? Get a stall</span></a>
       </div>
     </div>
     <div class="stack" aria-hidden="true">
