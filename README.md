@@ -2,8 +2,8 @@
 
 Bold & colorful direction (Clash Display + Satoshi). Single `index.html`, no build step.
 
-## Config (bottom of each index.html)
-- `WHATSAPP_URL`: WhatsApp Business short link (Business app > Tools > Short link)
+## Config (bottom of `index.html`)
+- `VM_WHATSAPP_NUMBER`: digits-only E.164 without `+` (currently `66655841131` → `https://wa.me/66655841131`)
 - `VIDEO_URL`: YouTube embed URL or `video/brand.mp4` (empty = poster)
 
 Fonts: Fontshare (free for commercial use). Photos: Unsplash placeholders; replace with real market photos.
