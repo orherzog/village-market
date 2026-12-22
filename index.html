@@ -53,7 +53,14 @@ h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 .bar nav{display:flex;gap:26px;font-weight:500}
 .bar nav a{text-decoration:none}
 .bar nav a:hover{color:var(--yellow)}
-@media(max-width:900px){.bar nav{display:none}}
+@media(max-width:900px){
+  .bar nav{display:flex;margin-inline-start:auto;gap:0}
+  .bar nav a{display:none}
+  .bar nav a[href="/jobs/"]{display:inline;color:var(--cream);white-space:nowrap}
+}
+@media(max-width:420px){
+  .brand b{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+}
 .hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;padding-block:clamp(28px,5vw,64px) clamp(72px,9vw,120px)}
 .hero h1{font-size:clamp(4rem,11.5vw,10.5rem)}
 .hero h1 span{display:block;color:var(--yellow)}
@@ -203,7 +210,7 @@ html[lang="th"] .ev li{line-height:1.25}
 html[lang="th"] p{line-height:1.75}
 
 /* brand (logo) */
-.brand{display:inline-flex;align-items:center;gap:10px;color:inherit;text-decoration:none}
+.brand{display:inline-flex;align-items:center;gap:10px;color:inherit;text-decoration:none;position:relative}
 .brand img{height:30px;width:auto;display:block}
 .hero h1.logo{margin:0;line-height:0}
 .hero h1.logo img{width:clamp(240px,30vw,430px);height:auto;display:block}
@@ -602,7 +609,7 @@ fill="currentColor" stroke="none">
 </g></symbol><!-- Button icons: Phosphor Icons fill (MIT) @phosphor-icons/core --><symbol id="i-wa" viewBox="0 0 256 256"><path fill="currentColor" d="M152.58,145.23l23,11.48A24,24,0,0,1,152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155ZM232,128A104,104,0,0,1,79.12,219.82L45.07,231.17a16,16,0,0,1-20.24-20.24l11.35-34.05A104,104,0,1,1,232,128Zm-40,24a8,8,0,0,0-4.42-7.16l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88A40,40,0,0,0,192,152Z"/></symbol><symbol id="i-ig" viewBox="0 0 256 256"><path fill="currentColor" d="M176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24ZM128,176a48,48,0,1,1,48-48A48.05,48.05,0,0,1,128,176Zm60-96a12,12,0,1,1,12-12A12,12,0,0,1,188,80Zm-28,48a32,32,0,1,1-32-32A32,32,0,0,1,160,128Z"/></symbol><symbol id="i-map" viewBox="0 0 256 256"><path fill="currentColor" d="M228.92,49.69a8,8,0,0,0-6.86-1.45L160.93,63.52,99.58,32.84a8,8,0,0,0-5.52-.6l-64,16A8,8,0,0,0,24,56V200a8,8,0,0,0,9.94,7.76l61.13-15.28,61.35,30.68A8.15,8.15,0,0,0,160,224a8,8,0,0,0,1.94-.24l64-16A8,8,0,0,0,232,200V56A8,8,0,0,0,228.92,49.69ZM96,176a8,8,0,0,0-1.94.24L40,189.75V62.25L95.07,48.48l.93.46Zm120,17.75-55.07,13.77-.93-.46V80a8,8,0,0,0,1.94-.23L216,66.25Z"/></symbol><symbol id="i-stall" viewBox="0 0 256 256"><path fill="currentColor" d="M231.69,93.81,217.35,43.6A16.07,16.07,0,0,0,202,32H54A16.07,16.07,0,0,0,38.65,43.6L24.31,93.81A7.94,7.94,0,0,0,24,96v16a40,40,0,0,0,16,32v72a8,8,0,0,0,8,8H208a8,8,0,0,0,8-8V144a40,40,0,0,0,16-32V96A7.94,7.94,0,0,0,231.69,93.81ZM88,112a24,24,0,0,1-35.12,21.26,7.88,7.88,0,0,0-1.82-1.06A24,24,0,0,1,40,112v-8H88Zm64,0a24,24,0,0,1-48,0v-8h48Zm64,0a24,24,0,0,1-11.07,20.2,8.08,8.08,0,0,0-1.8,1.05A24,24,0,0,1,168,112v-8h48Z"/></symbol></svg>
 
 <header class="hero" id="top"><div class="wrap">
-  <div class="bar"><a class="brand" href="#top"><img src="/assets/sun.svg" alt="" width="44" height="30"><b>Village Market</b></a>
+  <div class="bar"><a class="brand" href="#top" aria-label="Village Market"><img src="/assets/sun.svg" alt="" width="44" height="30"><b>Village Market</b></a>
     <nav aria-label="Main"><a href="#about" data-i18n="nav_about">About</a><a href="#inside" data-i18n="nav_inside">Inside</a><a href="#food" data-i18n="nav_food">Food</a><a href="#bar-cafe" data-i18n="nav_bar">Bar &amp; cafe</a><a href="#events" data-i18n="nav_events">Events</a><a href="#vendors" data-i18n="nav_vendors">Vendors</a><a href="/jobs/" data-i18n="nav_jobs">Jobs</a><a href="#faq" data-i18n="nav_faq">FAQ</a><a href="#contact" data-i18n="nav_contact">Contact</a></nav>
     <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="th" lang="th">ไทย</button></div>
   </div>
