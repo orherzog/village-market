@@ -84,7 +84,9 @@ h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 .about p+p{margin-top:16px}
 
 /* hero location */
-.hero .loc{margin-top:10px;font-weight:500;opacity:.85}
+.hero .loc{margin-top:10px;font-weight:500;opacity:.85;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.hero .loc a{color:var(--yellow);font-weight:700;text-decoration:underline;text-underline-offset:3px;opacity:1}
+.hero .loc a:hover{color:var(--cream)}
 
 /* inside */
 .inside{background:var(--yellow);padding-block:clamp(80px,11vw,140px);border-block:3px solid var(--ink)}
@@ -601,7 +603,7 @@ fill="currentColor" stroke="none">
     <div>
       <h1 class="logo"><img src="/assets/logo.svg" alt="Village Market" width="430" height="462" fetchpriority="high"></h1>
       <p class="tag" data-i18n="tag">The new heart of Chaloklum's food scene</p>
-      <p class="loc" data-i18n="loc">Chaloklum, Koh Phangan, by the road to Malibu Beach</p>
+      <p class="loc"><span data-i18n="loc">Chaloklum, Koh Phangan, by the road to Malibu Beach</span><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Village+Market+Chaloklum" target="_blank" rel="noopener" data-i18n="dir">Get directions</a></p>
       <div class="ctas">
         <a class="btn js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta">Contact us on WhatsApp</span></a>
         <a class="btn ghost" href="#vendors" data-i18n="cta_vendor_link">Food vendor? Get a stall</a>
