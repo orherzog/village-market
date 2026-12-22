@@ -88,6 +88,10 @@
       mail_job_ops: "ผู้จัดการฝ่ายปฏิบัติการ",
       mail_job_bar: "ผู้จัดการบาร์และร้านค้าในตลาด",
       mail_job_staff: "พนักงานทั่วไปและแคชเชียร์",
+      via_fb: "(ผ่าน Facebook)",
+      via_email: "(ผ่านอีเมล)",
+      via_wa: "(ผ่าน WhatsApp)",
+      mail_job_body: "สวัสดี Village Market! สนใจตำแหน่ง {title} และอยากสอบถามรายละเอียดเพิ่มเติม",
       f_food: "คุณทำอาหารอะไร?",
       f_food_ph: "เช่น ปิ้งย่างอีสาน พิซซ่าเตาฟืน โบวล์วีแกน",
       f_size: "ขนาดแผง",
@@ -186,6 +190,10 @@
     mail_job_ops: 'Operations Manager',
     mail_job_bar: 'Bar and Stalls Manager',
     mail_job_staff: 'Market Staff and Cashier',
+    via_fb: '(via Facebook)',
+    via_email: '(via email)',
+    via_wa: '(via WhatsApp)',
+    mail_job_body: "Hi Village Market! I'm interested in the {title} position and would like to ask for more details.",
     m_hi: "Hi! I'm interested in a stall at Village Market", m_food: 'Food', m_size: 'Stall size', m_exp: 'Experience', m_link: 'Instagram/menu', m_more: 'More',
     f_err: 'Please tell us what you cook.'
   };
@@ -199,6 +207,25 @@
 
   var NUMBER = (window.VM_WHATSAPP_NUMBER || '');
   function waLink(text) { return 'https://wa.me/' + NUMBER + '?text=' + encodeURIComponent(text); }
+
+  // Outreach source from /jobs/fb/, /jobs/email/, /jobs/wa/ — pathname survives document.write() loads.
+  function jobSource() {
+    var path = (location.pathname || '').replace(/\/+$/, '');
+    if (path === '/jobs/fb') return 'fb';
+    if (path === '/jobs/email') return 'email';
+    if (path === '/jobs/wa') return 'wa';
+    return '';
+  }
+
+  function viaTag(w, source) {
+    if (!source) return '';
+    return w['via_' + source] || EN_WA['via_' + source] || '';
+  }
+
+  function withVia(text, tag) {
+    if (!tag || !text) return text;
+    return String(text).replace(/\s+$/, '') + ' ' + tag;
+  }
 
   function apply(lang) {
     var d = T[lang] || {};
@@ -215,18 +242,29 @@
     });
     CUR = lang;
     var w = lang === 'en' ? EN_WA : d;
-    document.querySelectorAll('.js-wa').forEach(function (a) { a.href = waLink(w.wa); });
+    var source = jobSource();
+    var via = viaTag(w, source);
+    // .js-wa gets the jobs outreach source tag only on /jobs/fb|email|wa/ (jobSource is empty elsewhere).
+    document.querySelectorAll('.js-wa').forEach(function (a) { a.href = waLink(withVia(w.wa, via) || w.wa); });
     document.querySelectorAll('.js-wa-vendor').forEach(function (a) { a.href = waLink(w.wa_vendor); });
     document.querySelectorAll('.js-wa-notify').forEach(function (a) { a.href = waLink(w.wa_notify); });
     document.querySelectorAll('[data-wa-job]').forEach(function (a) {
       var key = 'wa_job_' + a.dataset.waJob;
-      var text = w[key] || EN_WA[key];
+      var text = withVia(w[key] || EN_WA[key], via);
       if (text) a.href = waLink(text);
     });
     document.querySelectorAll('[data-mail-job]').forEach(function (a) {
       var key = 'mail_job_' + a.dataset.mailJob;
-      var subject = w[key] || EN_WA[key];
-      if (subject) a.href = 'mailto:admin@villagemarket-kpg.com?subject=' + encodeURIComponent(subject);
+      var title = w[key] || EN_WA[key];
+      if (!title) return;
+      var subject = withVia(title, via);
+      var href = 'mailto:admin@villagemarket-kpg.com?subject=' + encodeURIComponent(subject);
+      if (via) {
+        var bodyTpl = w.mail_job_body || EN_WA.mail_job_body;
+        var body = withVia(bodyTpl.replace('{title}', title), via);
+        href += '&body=' + encodeURIComponent(body);
+      }
+      a.href = href;
     });
     document.querySelectorAll('.lang button').forEach(function (b) {
       b.setAttribute('aria-pressed', b.dataset.lang === lang ? 'true' : 'false');

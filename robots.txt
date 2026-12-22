@@ -2,5 +2,8 @@ User-agent: *
 Allow: /
 Disallow: /sign/
 Disallow: /maps/
+Disallow: /jobs/fb/
+Disallow: /jobs/email/
+Disallow: /jobs/wa/
 
 Sitemap: https://villagemarket-kpg.com/sitemap.xml
