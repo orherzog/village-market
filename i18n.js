@@ -224,7 +224,7 @@
 
   function withVia(text, tag) {
     if (!tag || !text) return text;
-    return text + ' ' + tag;
+    return String(text).replace(/\s+$/, '') + ' ' + tag;
   }
 
   function apply(lang) {
@@ -244,7 +244,8 @@
     var w = lang === 'en' ? EN_WA : d;
     var source = jobSource();
     var via = viaTag(w, source);
-    document.querySelectorAll('.js-wa').forEach(function (a) { a.href = waLink(w.wa); });
+    // .js-wa gets the jobs outreach source tag only on /jobs/fb|email|wa/ (jobSource is empty elsewhere).
+    document.querySelectorAll('.js-wa').forEach(function (a) { a.href = waLink(withVia(w.wa, via) || w.wa); });
     document.querySelectorAll('.js-wa-vendor').forEach(function (a) { a.href = waLink(w.wa_vendor); });
     document.querySelectorAll('.js-wa-notify').forEach(function (a) { a.href = waLink(w.wa_notify); });
     document.querySelectorAll('[data-wa-job]').forEach(function (a) {
