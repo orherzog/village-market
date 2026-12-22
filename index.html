@@ -43,8 +43,13 @@ h2.d{font-size:clamp(2.8rem,7.5vw,6.6rem)}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
 .btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
 .btn svg{width:22px;height:22px}
-.btn.map{background:var(--cream);color:var(--ink);padding-left:12px;gap:12px}
-.btn.map img{width:34px;height:34px;flex:none;border-radius:9px;display:block}
+.btn.map{background:var(--cream);color:var(--ink)}
+.btn.map,.btn:has(.ico-tile),.btn:has(> img){padding-left:12px;gap:12px}
+.btn > img,.btn .ico-tile{width:34px;height:34px;flex:none;border-radius:9px;display:block}
+.btn .ico-tile{display:grid;place-items:center;background:var(--sand);border:2px solid var(--ink);color:var(--ink)}
+.btn .ico-tile svg{width:18px;height:18px}
+.btn.ghost .ico-tile{background:rgba(247,235,208,.2);border-color:var(--cream);color:var(--cream)}
+.btn.ghost:hover .ico-tile{background:var(--sand);border-color:var(--ink);color:var(--ink)}
 
 /* hero */
 .hero{background:var(--red);color:var(--cream);position:relative;overflow:hidden}
@@ -605,9 +610,9 @@ fill="currentColor" stroke="none">
       <p class="tag" data-i18n="tag">The new heart of Chaloklum's food scene</p>
       <p class="loc" data-i18n="loc">Chaloklum, Koh Phangan, by the road to Malibu Beach</p>
       <div class="ctas">
-        <a class="btn js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta">Contact us on WhatsApp</span></a>
+        <a class="btn js-wa" href="#" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span data-i18n="cta">Contact us on WhatsApp</span></a>
         <a class="btn map" href="https://www.google.com/maps/dir/?api=1&amp;destination=Village+Market+Chaloklum" target="_blank" rel="noopener"><img src="/assets/map-pin.svg" alt="" width="34" height="34" aria-hidden="true"><span data-i18n="dir">Get directions</span></a>
-        <a class="btn ghost" href="#vendors" data-i18n="cta_vendor_link">Food vendor? Get a stall</a>
+        <a class="btn ghost" href="#vendors"><img src="/assets/stall.svg" alt="" width="34" height="34" aria-hidden="true"><span data-i18n="cta_vendor_link">Food vendor? Get a stall</span></a>
       </div>
     </div>
     <div class="stack" aria-hidden="true">
@@ -673,7 +678,7 @@ fill="currentColor" stroke="none">
     <li><span data-i18n="ev4">Open mic</span> <span class="dsc" data-i18n="ev4d">Bring your song, your poem or your joke.</span></li>
     <li><span data-i18n="ev5">Seasonal celebrations</span> <span class="dsc" data-i18n="ev5d">Thai holidays and island festivals, market style.</span></li>
   </ul>
-  <div class="notify"><p data-i18n="notify_q">Want to know when we open?</p><a class="btn js-wa-notify" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="notify_btn">Notify me on WhatsApp</span></a><a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@villagemarket.kpg</a></div>
+  <div class="notify"><p data-i18n="notify_q">Want to know when we open?</p><a class="btn js-wa-notify" href="#" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span data-i18n="notify_btn">Notify me on WhatsApp</span></a><a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-ig"/></svg></span>@villagemarket.kpg</a></div>
 </div></section>
 
 <section class="film" id="film"><div class="wrap">
@@ -698,7 +703,7 @@ fill="currentColor" stroke="none">
       <label><span><span data-i18n="f_link">Instagram or menu link</span> <span class="opt" data-i18n="f_opt">(optional)</span></span><input name="link" inputmode="url" autocomplete="off" placeholder="@yourfood"></label>
       <label><span><span data-i18n="f_more">Anything else?</span> <span class="opt" data-i18n="f_opt">(optional)</span></span><textarea name="more"></textarea></label>
       <p class="err" id="vform-err" role="alert" aria-live="polite"></p>
-      <button class="btn" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="f_send">Send on WhatsApp</span></button>
+      <button class="btn" type="submit"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span data-i18n="f_send">Send on WhatsApp</span></button>
     </form>
     <p class="alt"><span data-i18n="f_alt">Prefer to just chat?</span> <a class="js-wa-vendor" href="#" target="_blank" rel="noopener" data-i18n="f_alt_a">Message us on WhatsApp</a></p>
   </div>
@@ -711,15 +716,15 @@ fill="currentColor" stroke="none">
   <div class="list"><details><summary data-i18n="faq_q1">Where is Village Market?</summary><p data-i18n-html="faq_a1">In Chaloklum, in the north of Koh Phangan, on the road to Malibu Beach. <a href="https://www.google.com/maps?cid=17226743170002979274" target="_blank" rel="noopener">Open in Google Maps</a></p></details><details><summary data-i18n="faq_q2">When do you open?</summary><p data-i18n-html="faq_a2">We are getting ready. Tap “Notify me on WhatsApp” and we will message you when the market opens.</p></details><details><summary data-i18n="faq_q3">Is there parking?</summary><p data-i18n-html="faq_a3">Yes, free parking on site, easy to reach by scooter or car.</p></details><details><summary data-i18n="faq_q4">Is it good for kids?</summary><p data-i18n-html="faq_a4">Yes. Village Market is designed for families, with a kids corner and plenty of space to move around.</p></details><details><summary data-i18n="faq_q5">Can I bring my dog?</summary><p data-i18n-html="faq_a5">Yes, dogs are welcome.</p></details><details><summary data-i18n="faq_q6">Are there vegan and vegetarian options?</summary><p data-i18n-html="faq_a6">Yes, you will find vegan and vegetarian dishes among the stalls.</p></details><details><summary data-i18n="faq_q7">Can I pay by card?</summary><p data-i18n-html="faq_a7">Yes, card payments are accepted.</p></details><details><summary data-i18n="faq_q8">How do I get a stall?</summary><p data-i18n-html="faq_a8">Fill in the short form in the “Scanned our sign?” section, or message us on WhatsApp and tell us about your food.</p></details></div>
 </div></section>
 <section class="insta" id="instagram"><div class="wrap">
-  <div class="head"><h2 class="d" data-i18n="ig_h">On Instagram</h2><a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@villagemarket.kpg</a></div>
+  <div class="head"><h2 class="d" data-i18n="ig_h">On Instagram</h2><a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-ig"/></svg></span>@villagemarket.kpg</a></div>
   <div class="feed" id="igfeed"></div>
 </div></section>
 <section class="contact" id="contact"><div class="wrap">
   <h2 class="d" data-i18n="c_h">Say hello</h2>
   <div class="row">
     <p data-i18n-html="c_p">Chaloklum, Koh Phangan, Thailand<br>On the road to Malibu Beach<br><a class="map" href="https://www.google.com/maps?cid=17226743170002979274" target="_blank" rel="noopener">Open in Google Maps</a></p>
-    <div class="cbtns"><a class="btn js-wa" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg><span data-i18n="cta">Contact us on WhatsApp</span></a>
-    <a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg><span data-i18n="ig">Follow us on Instagram</span></a></div>
+    <div class="cbtns"><a class="btn js-wa" href="#" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-wa"/></svg></span><span data-i18n="cta">Contact us on WhatsApp</span></a>
+    <a class="btn ig" href="https://www.instagram.com/villagemarket.kpg/" target="_blank" rel="noopener"><span class="ico-tile" aria-hidden="true"><svg><use href="#i-ig"/></svg></span><span data-i18n="ig">Follow us on Instagram</span></a></div>
   </div>
   <div class="mapbox"><iframe src="https://maps.google.com/maps?cid=17226743170002979274&amp;z=16&amp;hl=en&amp;output=embed" title="Village Market location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
   <img class="foot-logo" src="/assets/logo.svg" alt="" width="150" height="161" loading="lazy">

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+  <!-- tile -->
+  <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="#F0DDB3" stroke="#2B0806" stroke-width="2.5"/>
+  <!-- awning -->
+  <path d="M7 14h26v7H7z" fill="#EF443A" stroke="#2B0806" stroke-width="1.6"/>
+  <path d="M7 14l3.2-5h19.6L33 14" fill="#F9A119" stroke="#2B0806" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M13.5 9.2V21M20 9V21M26.5 9.2V21" stroke="#2B0806" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- counter -->
+  <rect x="9" y="22" width="22" height="9" rx="2" fill="#F7EBD0" stroke="#2B0806" stroke-width="1.6"/>
+  <!-- bowl -->
+  <path d="M15 25.5h6c0 2.4-1.3 4-3 4s-3-1.6-3-4z" fill="#4F8A8E" stroke="#2B0806" stroke-width="1.3"/>
+  <path d="M23.5 26.2h5.5" stroke="#2B0806" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="26.2" cy="24.2" r="1.5" fill="#EF443A" stroke="#2B0806" stroke-width="1.1"/>
+</svg>
